@@ -11,3 +11,7 @@
 ## Day 003
 - Python: variables, data types, strings, numbers, conversion, f-strings, truthiness, mutability
 - Added exercises, tested solutions, quiz, glossary and a Python cheatsheet
+
+## Day 004
+- Databases: SQL SELECT, WHERE, ORDER BY, LIMIT, aggregates, GROUP BY/HAVING, INSERT/UPDATE/DELETE
+- Added sample schema, exercises, solutions checked by a sqlite3 test runner, quiz and SQL cheatsheet
