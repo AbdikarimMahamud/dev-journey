@@ -15,3 +15,7 @@
 ## Day 004
 - Databases: SQL SELECT, WHERE, ORDER BY, LIMIT, aggregates, GROUP BY/HAVING, INSERT/UPDATE/DELETE
 - Added sample schema, exercises, solutions checked by a sqlite3 test runner, quiz and SQL cheatsheet
+
+## Day 005
+- React: components, JSX, props, useState, events and forms, lists and keys, conditional rendering
+- Added a todo app example, a zero-install playground, exercises with solutions, quiz and React cheatsheet
